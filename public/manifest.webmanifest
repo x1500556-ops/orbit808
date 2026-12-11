@@ -1,0 +1,20 @@
+{
+  "name": "REA — Reverse Engineer Anything",
+  "short_name": "REA",
+  "description": "Trace any public page into a better React app. No login required.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f8fc",
+  "theme_color": "#f7f8fc",
+  "categories": ["developer", "productivity", "design"],
+  "icons": [
+    {
+      "src": "/rea-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
